@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "main": "dist/commonjs/index.js",
   "module": "dist/es6/index.js",
-  "sideEffects": false,
+  "sideEffects": ["*.css"],
   "types": "dist/es6/index.d.ts",
   "repository": {
     "type": "git",
@@ -18,7 +18,8 @@
     "*/lib/*",
     "*/index.ts",
     "dist/",
-    "index.ts"
+    "index.ts",
+    "focus-ring.css"
   ],
   "scripts": {
     "watch": "yarn build:es6 -w",
